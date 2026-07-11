@@ -130,7 +130,7 @@
       <div class="faq-item">
         <p class="question">What is Together mode?</p>
         <div class="answer">
-          <p>Together mode lets two or more kids draw on the same canvas at the same time from separate devices. Each device can see everyone's strokes in real time — great for siblings, classmates, or drawing with a friend on the same Wi-Fi network.</p>
+          <p>Together mode lets two or more kids draw on the same canvas at the same time from separate devices. Each device can see everyone's strokes in real time — great for siblings, classmates, or drawing with a friend nearby. Devices connect directly to each other over Wi-Fi or Bluetooth; no internet connection is needed.</p>
         </div>
       </div>
 
@@ -139,19 +139,24 @@
         <div class="answer">
           <p>All devices must:</p>
           <ul>
-            <li>Be on the same Wi-Fi network, <strong>or</strong> be near each other so they can connect directly via Bluetooth/peer-to-peer Wi-Fi</li>
+            <li>Have <strong>Wi-Fi or Bluetooth turned on</strong> (at least one radio on each device — both radios on gives the best connection)</li>
+            <li>Be physically near each other (in the same room)</li>
             <li>Have DrawBuddies installed</li>
-            <li>Have the Local Network permission granted (see below)</li>
+            <li>Have the <strong>Local Network</strong> and <strong>Bluetooth</strong> permissions granted (see below)</li>
           </ul>
-          <p>No internet connection is required — the devices talk directly to each other.</p>
+          <p>The app picks the best available path automatically: same Wi-Fi network first, then peer-to-peer Wi-Fi, then Bluetooth. No internet connection is required.</p>
         </div>
       </div>
 
       <div class="faq-item">
-        <p class="question">How do I allow the Local Network permission?</p>
+        <p class="question">How do I allow the Local Network and Bluetooth permissions?</p>
         <div class="answer">
-          <p>The first time Together mode is used, iOS will ask: <em>"DrawBuddies would like to find and connect to devices on your local network."</em> Tap <strong>Allow</strong>.</p>
-          <p>If you accidentally tapped Don't Allow, go to <strong>Settings &rarr; Privacy &amp; Security &rarr; Local Network</strong> and turn on the toggle for DrawBuddies.</p>
+          <p>The first time Together mode is used, iOS will ask two things:</p>
+          <ul>
+            <li><em>"DrawBuddies would like to find and connect to devices on your local network."</em> — Tap <strong>Allow</strong>.</li>
+            <li><em>"DrawBuddies would like to use Bluetooth."</em> — Tap <strong>OK</strong>.</li>
+          </ul>
+          <p>If you accidentally denied either permission, you can re-enable them in <strong>Settings &rarr; Privacy &amp; Security &rarr; Local Network</strong> (for Local Network) or <strong>Settings &rarr; DrawBuddies</strong> (for Bluetooth).</p>
         </div>
       </div>
 
@@ -166,12 +171,13 @@
         <p class="question">Together mode is not connecting — what should I try?</p>
         <div class="answer">
           <ul>
-            <li>Make sure all devices are on the <strong>same Wi-Fi network</strong> (check the network name in Settings on each device).</li>
+            <li>Make sure <strong>Wi-Fi or Bluetooth is turned on</strong> on both devices — at least one radio must be active. Having both on gives the best chance of a fast connection.</li>
             <li>Confirm the <strong>Local Network permission</strong> is allowed for DrawBuddies on every device (Settings &rarr; Privacy &amp; Security &rarr; Local Network).</li>
-            <li>Check that <strong>Bluetooth is on</strong> — Multipeer Connectivity uses Bluetooth to discover nearby devices even over Wi-Fi.</li>
-            <li>Make sure <strong>Airplane Mode is off</strong> on all devices.</li>
+            <li>Confirm the <strong>Bluetooth permission</strong> is allowed for DrawBuddies on every device (Settings &rarr; DrawBuddies).</li>
+            <li>Make sure <strong>Airplane Mode is off</strong> on all devices (or, if Airplane Mode is on, that Wi-Fi or Bluetooth is manually re-enabled).</li>
             <li>Try closing and reopening the Together screen on one or both devices, then wait 10–15 seconds for discovery to complete.</li>
-            <li>Some Wi-Fi routers block device-to-device traffic. If you keep having trouble, try turning Wi-Fi off on both devices and relying on Bluetooth alone (the devices just need to be within a few metres of each other).</li>
+            <li>If devices are on the same Wi-Fi network but still not finding each other, some routers block device-to-device traffic. Try moving the devices closer together so they can fall back to Bluetooth or peer-to-peer Wi-Fi.</li>
+            <li>Note: joining an in-progress drawing over Bluetooth can take a little longer than over Wi-Fi — give it up to 30 seconds before trying again.</li>
           </ul>
         </div>
       </div>
@@ -179,7 +185,7 @@
       <div class="faq-item">
         <p class="question">Is Together mode safe? Does it use the internet?</p>
         <div class="answer">
-          <p>Yes, it's safe. Together mode uses Apple's Multipeer Connectivity framework, which sends drawing data directly between nearby devices. Nothing goes through the internet or any server. Only devices that are physically nearby and on the same session can see the shared canvas.</p>
+          <p>Yes, it's safe. Together mode uses Apple's Multipeer Connectivity framework, which sends drawing data directly between nearby devices — over the same Wi-Fi network, via peer-to-peer Wi-Fi, or via Bluetooth, depending on what's available. Nothing goes through the internet or any server. All traffic is encrypted end-to-end (including Bluetooth), so only devices that are physically nearby and joined to the same session can see the shared canvas.</p>
         </div>
       </div>
     </div>

@@ -102,9 +102,10 @@
     <p>Drawings and artwork are saved only on the local device using standard iOS storage. This data never leaves the device except when a parent or guardian explicitly chooses to share it (see "Sharing" below).</p>
 
     <h2>Together mode and local networking</h2>
-    <p>DrawBuddies includes a "Together" mode that lets two or more nearby devices share a drawing canvas over the same local Wi-Fi or direct peer-to-peer connection. This feature uses Apple's Multipeer Connectivity framework.</p>
+    <p>DrawBuddies includes a "Together" mode that lets two or more nearby devices share a drawing canvas. Depending on what's available, devices connect over the same local Wi-Fi network, peer-to-peer Wi-Fi (no shared network needed — just Wi-Fi turned on), or Bluetooth. This feature uses Apple's Multipeer Connectivity framework.</p>
     <ul>
-      <li>Drawing data is sent directly between nearby devices. It does not pass through any server operated by us or any third party.</li>
+      <li>Drawing data is sent directly between nearby devices — over local Wi-Fi, peer-to-peer Wi-Fi, or Bluetooth. It does not pass through any server operated by us or any third party.</li>
+      <li>All Together mode traffic is end-to-end encrypted by the app, including connections made over Bluetooth.</li>
       <li>Devices are identified in Together mode by short, playful generated names (such as "Orange Penguin") — not real names entered by users.</li>
       <li>No Together mode data is logged or retained anywhere beyond the devices involved in the session.</li>
     </ul>
